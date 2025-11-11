@@ -1,0 +1,10 @@
+tensorflow
+keras
+numpy
+pandas
+matplotlib
+scikit-learn
+opencv-python
+streamlit
+#to install libraries 
+#pip install -r requirements.txt
